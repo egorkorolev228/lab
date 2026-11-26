@@ -35,4 +35,3 @@ print(avg)
 
 rich = df[df["level"] > 50]
 rich.to_csv("rich_players.csv", index=False, encoding="utf-8")
-print("\nЗадание 7 — сохранено строк:", len(rich))
